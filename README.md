@@ -212,7 +212,17 @@ Accepts multi-part form data containing dual clinical scans.
   }
 }
 ```
+---
 
+## 🔗 DiaGuard Research Portfolio Series
+
+* **Practical 1:** Retinal & Plantar Image Preprocessing and Photometric-Safe Augmentation
+* **Practical 2:** 5-Stage Diabetic Retinopathy Grading (`ResNet-50`)
+* **Practical 3:** Binary Diabetic Foot Ulcer Screening (`EfficientNet-V2-S` — 0.9985 ROC-AUC, 98.06% Sensitivity)
+* **Practical 4 (This Repo):** Full-Stack FastAPI Clinical Inference Portal with Real-Time Grad-CAM (`Practical-4-diaguard-portal`)
+* **Practical 5:** Uncertainty Quantification, Calibration & Selective Clinical Abstention ([`Practical-5-diaguard-uncertainty`](https://github.com/niralivachhani26/Practical-5-diaguard-uncertainty))
+
+---
 ---
 
 ## 📄 Citation & Attribution
