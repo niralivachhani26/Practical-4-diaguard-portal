@@ -4,7 +4,8 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Zenodo Preprint](https://img.shields.io/badge/Zenodo-Preprint%20DOI-blue)](https://zenodo.org/)
+[![Zenodo Preprint](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24419798-blue)](https://doi.org/10.5281/zenodo.24419798)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0006--4777--630X-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-4777-630X)
 
 DiaGuard is an end-to-end, explainable multi-modal screening framework and clinical decision-support portal. It unifies five-stage **Diabetic Retinopathy (DR)** fundus grading and binary **Diabetic Foot Ulcer (DFU)** dermal detection within a single interface, featuring real-time **Gradient-weighted Class Activation Mapping (Grad-CAM)** spatial attention heatmaps and fused microvascular risk scoring.
 
@@ -230,13 +231,13 @@ Accepts multi-part form data containing dual clinical scans.
 If you use this project, code, or architecture in your research, please cite the associated preprint:
 
 ```bibtex
-@article{vachhani2026diaguard,
+@article{kaneriya2026diaguard,
   title     = {DiaGuard: An Explainable Multi-Modal Deep Learning Framework for Joint Diabetic Retinopathy and Foot Ulcer Risk Screening},
-  author    = {Vachhani, Nirali},
+  author    = {Kaneriya, Nirali},
   journal   = {Zenodo Preprint},
   year      = {2026},
-  doi       = {10.5281/zenodo.xxxxxxx},
-  url       = {https://doi.org/10.5281/zenodo.xxxxxxx}
+  doi       = {10.5281/zenodo.24419798},
+  url       = {[https://doi.org/10.5281/zenodo.24419798](https://doi.org/10.5281/zenodo.24419798)}
 }
 ```
 
